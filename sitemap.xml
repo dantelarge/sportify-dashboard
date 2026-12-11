@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://dantelarge.github.io/sportify-dashboard/index.html</loc>
-    <lastmod>2026-12-09T23:50:37.024Z</lastmod>
-  </url>
-  <url>
     <loc>https://dantelarge.github.io/sportify-dashboard/dashboard.html</loc>
-    <lastmod>2026-12-09T23:50:37.024Z</lastmod>
+    <lastmod>2026-12-11T02:15:04.297Z</lastmod>
   </url>
   <url>
     <loc>https://dantelarge.github.io/sportify-dashboard/about.html</loc>
-    <lastmod>2026-12-09T23:50:37.024Z</lastmod>
+    <lastmod>2026-12-11T02:15:04.297Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dantelarge.github.io/sportify-dashboard/index.html</loc>
+    <lastmod>2026-12-11T02:15:04.297Z</lastmod>
   </url>
 </urlset>
